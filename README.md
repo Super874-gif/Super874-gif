@@ -1,16 +1,27 @@
-## Hi there 👋
+# SuperUltraSonic Studios 🎮
 
-<!--
-**Super874-gif/Super874-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Independent game development • Browser games • 3D simulations • Multiplayer**
 
-Here are some ideas to get you started:
+Welcome! I'm the developer behind **SuperUltraSonic Studios**. I build browser-based games and experimental projects, including tornado simulations and multiplayer experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured projects
+
+- [Tornado Hunter 3D](https://github.com/Super874-gif/Tornado-Hunter-3D) — 3D tornado game project.
+- [Tornado Hunter Multiplayer](https://github.com/Super874-gif/Tornado-Hunter-Multiplayer) — Multiplayer server project.
+- [Tornado Hunter 3D 6P](https://github.com/Super874-gif/Tornado-Hunter-3D-6P) — Six-player Tornado Hunter project.
+- [Gibberlink AI](https://github.com/Super874-gif/gibberlink-ai) — AI experiment.
+
+## 🕹️ Play my games
+
+Visit the [SuperUltraSonic itch.io page](https://superultrasonic.itch.io/) to check out my games.
+
+## 🛠️ What I work on
+
+- Browser game development with HTML, CSS, and JavaScript
+- 3D game experiments and simulations
+- Multiplayer features and game servers
+- Updates, bug fixes, and performance improvements
+
+---
+
+*Thanks for stopping by! Follow along as the projects grow.* 🌪️
