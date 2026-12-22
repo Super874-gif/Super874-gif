@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="SuperUltraSonic.Inc_%20Electric%20Storm%20Logo.png" alt="SuperUltraSonic.Inc logo" width="900">
+</p>
+
 # SuperUltraSonic Studios 🎮
 
 **Independent game development • Browser games • 3D simulations • Multiplayer**
